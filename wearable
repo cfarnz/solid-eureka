@@ -261,26 +261,26 @@
           <div class="highlight-box">
             <h3 class="font-bold text-lg mb-3">Market Overview &amp; Investment Thesis</h3>
             <p class="mb-4">
-              The <strong>global wearable technology market</strong> reached <strong>$86.78–103.04 billion in 2025</strong>, with North America commanding <strong>35–45% of global market share</strong>
+              The <strong>global wearable technology market</strong> reached <strong>$86.78–103.04 billion in 2025</strong>. North America holds <strong>35–45% of global market share</strong>
               <a href="https://www.fortunebusinessinsights.com/industry-reports/wearable-medical-devices-market-101070" class="citation">[342]</a>
-              <a href="https://www.fortunebusinessinsights.com/wearable-technology-market-106000" class="citation">[360]</a>. The sector is projected to expand at <strong>11.6–20% CAGR through 2034</strong>, driven by AI-enabled personalization, sensor miniaturization, and expanding reimbursement frameworks.
+              <a href="https://www.fortunebusinessinsights.com/wearable-technology-market-106000" class="citation">[360]</a>. The sector will grow at <strong>11.6–20% CAGR through 2034</strong>. Three forces are pushing it there: AI-enabled personalization, smaller sensors, and wider insurance reimbursement.
             </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
             <div class="bg-gray-50 p-6 rounded-lg">
               <h4 class="font-bold text-lg mb-3">Hardware-Native</h4>
-              <p class="text-sm text-gray-600">Companies with proprietary hardware generating exclusive data assets and sustainable moats</p>
+              <p class="text-sm text-gray-600">Owns the hardware, owns the data it generates. Competitors can't buy their way into that dataset.</p>
               <div class="mt-4 text-xs font-medium">Oura, Whoop, Garmin, Coros, Ultrahuman</div>
             </div>
             <div class="bg-gray-50 p-6 rounded-lg">
               <h4 class="font-bold text-lg mb-3">Software-First</h4>
-              <p class="text-sm text-gray-600">Asset-light platforms achieving faster scaling through AI-native architectures</p>
+              <p class="text-sm text-gray-600">No hardware to build or ship. AI-native architecture lets these platforms scale faster than the hardware players.</p>
               <div class="mt-4 text-xs font-medium">Headspace, Noom, Function, MidiHealth</div>
             </div>
             <div class="bg-gray-50 p-6 rounded-lg">
               <h4 class="font-bold text-lg mb-3">Hybrid Models</h4>
-              <p class="text-sm text-gray-600">Optimal risk-adjusted returns through hardware-generated data feeding software monetization</p>
+              <p class="text-sm text-gray-600">Hardware generates the data, software monetizes it. That combination is what drives the return.</p>
               <div class="mt-4 text-xs font-medium">Strava, OneSkin, Eternal</div>
             </div>
           </div>
@@ -346,7 +346,7 @@
               </div>
               <p class="text-sm text-gray-600 mb-3">
                 <a href="https://www.fiercehealthcare.com/health-tech/startup-pockets-53m-personalized-health-testing-backed-celeb-investors-matt-damon-pedro" class="citation">[454]</a>
-                a16z&#39;s &#34;Medical Intelligence&#34; thesis positions Function Health as the next computational platform for preventative healthcare.
+                a16z&#39;s &#34;Medical Intelligence&#34; thesis bets Function Health becomes the computational platform for preventative healthcare.
               </p>
               <ul class="text-xs space-y-1">
                 <li>• Board representation: Daisy Wolf, Investing Partner</li>
@@ -365,7 +365,7 @@
               </div>
               <p class="text-sm text-gray-600 mb-3">
                 <a href="https://deepsense.in/zomato-temple-brand-impact-investor-consumer-analysis/" class="citation">[386]</a>
-                Armstrong&#39;s network provides authentic distribution channels and product validation credibility in endurance sports communities.
+                Armstrong&#39;s network reaches endurance athletes directly, not through a marketing campaign. That's distribution and validation in one relationship.
               </p>
               <ul class="text-xs space-y-1">
                 <li>• Oura: $11B valuation appreciation from early participation</li>
@@ -988,10 +988,9 @@
 
           <div class="mb-8">
             <p class="text-gray-600 mb-4">
-              Framework assesses companies along two critical dimensions:
-              <strong>Y-axis: AI/Autonomy Sophistication</strong> (predictive capability, personalization depth, automation level)
-              and
-              <strong>X-axis: Revenue/Market Presence</strong> (commercial scale, user base, market penetration).
+              This framework maps companies on two axes.
+              The <strong>Y-axis is AI/Autonomy Sophistication</strong>: predictive capability, personalization depth, automation level.
+              The <strong>X-axis is Revenue/Market Presence</strong>: commercial scale, user base, market penetration.
             </p>
           </div>
 
